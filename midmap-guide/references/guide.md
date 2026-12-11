@@ -31,13 +31,13 @@ Drag a node to move it within the board, changing its position or parent to reor
 
 Choose a layout from the canvas toolbar to view your board in different ways:
 
-- **Vertical layout**: Arrange topics vertically to explore a hierarchy from top to bottom.
-- **Horizontal layout**: Arrange topics horizontally to follow branches from left to right.
-- **Document layout**: Present topics in a document-like arrangement for reading through structured content.
+- **Vertical layout**: Arranges nodes vertically by hierarchy and collapses all node content by default. Useful for quickly browsing the node hierarchy.
+- **Document layout**: Arranges nodes vertically. Useful for browsing and reading content from top to bottom.
+- **Horizontal layout**: Arranges first-level child nodes horizontally. Useful for viewing the content of multiple nodes at once.
 
-Drag an empty area of the canvas to move around. Use the zoom controls to see details up close or get an overview; you can also fit the content to the canvas or return to actual size.
+When switching layouts, click to select a node beforehand; it will remain visible after the switch.
 
-Select a node before switching layouts to keep it visible, making it easier to stay oriented as the board rearranges.
+You can drag the board to move around and choose from three zoom levels. The zoom controls are in the toolbar at the top.
 
 ## Work with an agent
 
@@ -142,7 +142,7 @@ Move information between Midmap and Markdown files or other applications:
 
 Find more ways to use and customize Midmap:
 
-- **Documentation**: Explore the [English documentation](https://midmap.app/docs) or [Chinese documentation](https://midmap.app/cn/docs) for more features and guidance.
 - **Settings**: Open **Settings** from the sidebar to adjust Midmap.
 - **Help**: Open **Help** from the sidebar to find the user guide, send feedback, or get in touch.
 - **Sidebar**: Collapse the sidebar to make more room for the canvas, or expand it again when needed.
+- **Documentation**: Explore the [English documentation](https://midmap.app/docs) or [Chinese documentation](https://midmap.app/cn/docs) for more features and guidance.

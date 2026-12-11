@@ -14,4 +14,4 @@ Use the `midmap` skill for shared Midmap instructions before working with boards
 
 ## Create a guide board
 
-When the user asks for a guide to using Midmap as a board, create a new board using [`references/guide.md`](references/guide.md). Preserve its heading hierarchy as parent and child nodes, and write the board in the user's language.
+When the user asks for a guide to using Midmap as a board, create a new board from [`references/guide.md`](references/guide.md): map each heading to a node and its content to the node description, preserving hierarchy, order, and Markdown formatting. Translate into the user's language without summarizing or omitting content.
