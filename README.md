@@ -3,6 +3,14 @@
 Supporting agent skills for the [Midmap](https://midmap.app) application.
 Midmap provides MCP capabilities that these skills use to work with Midmap boards.
 
+## Skills
+
+- **midmap**: Use Midmap to capture, organize, and discuss information with an agent.
+- **midmap-guide**: Learn how to use Midmap or create a guide board.
+- **grill-with-midmap**: Explore and stress-test an idea through iterative questions, recording decisions in Midmap. Inspired by [grill-with-docs](https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs) and [grilling](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling) from mattpocock/skills.
+- **research-with-midmap**: Investigate a question and organize findings and sources in Midmap.
+- **organize-with-midmap**: Turn existing information into a clear, evolving structure in Midmap.
+
 ## Install
 
 Install the skills for your coding agent with:

@@ -1,9 +1,9 @@
 ---
 name: midmap
-description: Use this skill when the user wants to use Midmap to capture, organize, or discuss information; inspect or edit a board, nodes, or messages; or respond to board context. 
+description: Use this skill when the user wants to use Midmap to capture, organize, or discuss information; inspect or edit a board, nodes, or messages; or respond to board context.
 ---
 
-## On first use
+## Preparation
 
 - When a new session uses Midmap, call `midmap_usage` once to learn the available tools and their contract.
 - When Midmap MCP is unavailable, explain that you cannot access or change Midmap data, then guide the user to configure the MCP connection.
@@ -14,19 +14,26 @@ description: Use this skill when the user wants to use Midmap to capture, organi
 - When the context contains messages, respond to them unless the user asks otherwise.
   - discuss: the message should be replied in conversation, this is not a command.
   - command: the message should be executed. execute by default.
+- When the user asks to organize information and there is no current board, or the information is unrelated to the current board's topic, create a new board for it by default.
 - Use the fewest tools needed to complete the request.
 - Never claim to have read or changed board data unless the corresponding tool call succeeded.
 
-## How to Handle Requests
+## Handle requests
 
-### Organize information
+When the user has a more specific request, use the corresponding skill below to handle it.
 
-- When useful information emerges in the conversation, prioritize organizing it in Midmap unless the user explicitly says otherwise.
-- When the user asks to organize information and it has no clear connection to the current board, ask whether they want a new board before adding it.
+### Midmap guide
 
-### Answer usage questions
+When the user asks about Midmap's purpose or how to use it, such as “guide to using Midmap,” use the `midmap-guide` skill.
 
-- When the user asks what Midmap is for or how to work with an agent in Midmap, use [`references/overview.md`](references/overview.md). It describes product use cases and agent collaboration, not step-by-step interface instructions.
-- When the user asks how to use a specific feature, consult the [official docs](https://midmap.app/docs/) for instructions. Do not infer steps from the overview reference.
-- When the user asks to create a board and introduce Midmap, create the board, then explain its purpose and agent collaboration based on the overview reference.
-- Answer in the user's language.
+### Organize with Midmap
+
+When the user wants to organize specified information in Midmap, use the `organize-with-midmap` skill.
+
+### Grill with Midmap
+
+When the user wants to stress-test an idea, plan, or decision through questioning in Midmap, use the `grill-with-midmap` skill.
+
+### Research with Midmap
+
+When the user wants to research a topic and organize the findings in Midmap, use the `research-with-midmap` skill.
