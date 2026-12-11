@@ -1,3 +1,5 @@
+[English](README.md) | [中文](README.zh-CN.md)
+
 # Midmap Skills
 
 Supporting agent skills for the [Midmap](https://midmap.app) application.
